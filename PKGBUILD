@@ -1,5 +1,5 @@
-# Maintainer: Ryan Hughes <ryan@omarchy.org>
-pkgname=omarchy-lazyvim
+# Maintainer: Ryan Hughes <ryan@sigmaos.org>
+pkgname=sigmaos-lazyvim
 pkgver=2025.08.29
 pkgrel=1
 pkgdesc="Pre-built LazyVim configuration with cached plugins"
@@ -46,7 +46,7 @@ build() {
 package() {
   cd "$srcdir"
 
-  # Install everything to /usr/share/omarchy-lazyvim
+  # Install everything to /usr/share/sigmaos-lazyvim
   install -dm755 "$pkgdir/usr/share/$pkgname"
 
   # Copy all the built artifacts
@@ -59,5 +59,5 @@ package() {
   find "$pkgdir/usr/share/$pkgname" -type f -exec chmod 644 {} \;
 
   # Install setup script to /usr/bin
-  install -Dm755 "$startdir/omarchy-lazyvim-setup" "$pkgdir/usr/bin/omarchy-lazyvim-setup"
+  install -Dm755 "$startdir/sigmaos-lazyvim-setup" "$pkgdir/usr/bin/sigmaos-lazyvim-setup"
 }
