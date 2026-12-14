@@ -4,6 +4,12 @@
 
 set -euo pipefail
 
+case "${1:-}" in
+  -h|--help) printf '%s\n' "usage: sigmaos-lazyvim-setup" "Installs the sigmaos-lazyvim Neovim config into ~/.config/nvim."; exit 0 ;;
+  "") ;;
+  *) echo "usage: sigmaos-lazyvim-setup" >&2; exit 2 ;;
+esac
+
 PACKAGE_DIR="/usr/share/sigmaos-lazyvim"
 CONFIG_DIR="${HOME}/.config/nvim"
 DATA_DIR="${HOME}/.local/share/nvim"
