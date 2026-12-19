@@ -1,6 +1,6 @@
 ---
 name: sigmaos-lazyvim-maintenance
-description: Maintain SigmaOS-lazyvim (sigmaos): Maintain SigmaOS-lazyvim implementation, tests, security, and SigmaOS fleet parity.
+description: "Maintain SigmaOS-lazyvim (sigmaos): Maintain SigmaOS-lazyvim implementation, tests, security, and SigmaOS fleet parity."
 ---
 
 # SigmaOS-lazyvim Maintenance & Parity Skill
