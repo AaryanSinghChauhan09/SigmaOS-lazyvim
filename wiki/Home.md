@@ -1,6 +1,6 @@
 # SigmaOS-lazyvim
 
-SigmaOS -lazyvim component.
+Neovim configuration optimized for SigmaOS with LazyVim distribution.
 
 ## Overview
 
