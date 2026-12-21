@@ -8,7 +8,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-lazyvim
 - **Description:** Neovim configuration optimized for SigmaOS with LazyVim distribution
-- **Implementation:** shell tool(s): `sigmaos-lazyvim-setup`
+- **Implementation:** 2 shell script(s), ~122 LOC + shell tool(s): `sigmaos-lazyvim-setup`
 - **Language:** shell · **Maturity:** unknown
 - **Tests:** `tests/` present · **CI workflows:** 1
 - **Last commit:** docs: fix build/test gates in wiki staging and agent rules (2026-12-21)
