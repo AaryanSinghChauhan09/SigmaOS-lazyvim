@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** Neovim/LazyVim config manager
+- **Description:** Neovim configuration optimized for SigmaOS with LazyVim distribution
 - **Working State:** **Implemented (Tests Missing/Unverified)**
 - **Component Metadata:** Name `lazyvim` · Version `0.1.0` · Kind `component` · Category `sigmaos`
 - **Declared Maturity:** `Unspecified` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
