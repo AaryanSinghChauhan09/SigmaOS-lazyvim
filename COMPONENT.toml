@@ -1,5 +1,5 @@
 [component]
-name = "lazyvim"
+name = "SigmaOS-lazyvim"
 description = "Neovim configuration optimized for SigmaOS with LazyVim distribution"
 id = "sigmaos-lazyvim"
 kind = "component"
